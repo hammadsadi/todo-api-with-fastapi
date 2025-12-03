@@ -1,0 +1,24 @@
+# Python venv
+env/
+venv/
+ENV/
+
+# Python compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE files
+.vscode/
+.idea/
+
+# Environment variables
+.env
+
+# Cache
+*.log
+.cache/
+
+# macOS / Linux files
+.DS_Store
